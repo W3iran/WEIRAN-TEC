@@ -1,0 +1,18 @@
+weiran-ai/
+│
+├── backend/                     # 后端代码（Node.js + Express）
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── server.js                 # 主后端入口
+│   ├── .env.example               # 环境变量示例（记得部署时改成你的API key）
+│   └── ...（可能还有 routes / utils 等子文件夹）
+│
+├── frontend/                    # 前端代码（React）
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── public/                   # 静态资源
+│   ├── src/                      # React 源码（App.js / i18n.js 等）
+│   └── ...
+│
+├── README.md                     # 项目说明
+└── （可能还有.gitignore、配置文件等）
